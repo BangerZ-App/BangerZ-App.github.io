@@ -1,0 +1,5 @@
+BangerZ App — page de lancement (icône sur l'écran d'accueil)
+
+Adresse : https://bangerz-app.github.io/
+La page ouvre l'appli BangerZ (Google Apps Script, compte BangerZ) en plein écran.
+Pour changer de serveur : modifier l'adresse data-src de l'iframe « appli » dans index.html.
